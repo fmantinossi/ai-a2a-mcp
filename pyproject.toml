@@ -1,0 +1,15 @@
+[project]
+name = "a-ponte"
+version = "1.0.0"
+description = "A Ponte: agente A2A com MCP por dentro (Central de Salas, Hill Valley Tech)"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp==2.4.0",
+    "httpx==0.29.0",
+    "starlette==1.11.2",
+    "uvicorn==0.58.0",
+    "pydantic==2.14.4",
+]
+
+[tool.setuptools]
+py-modules = []
